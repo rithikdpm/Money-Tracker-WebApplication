@@ -40,3 +40,4 @@ An offline Android version (Capacitor, data stored on the phone) is in a separat
 ## Screenshots
 Add your screenshots here.
 "# Money-Tracker-WebApplication" 
+"# Money-Tracker-WebApplication" 
